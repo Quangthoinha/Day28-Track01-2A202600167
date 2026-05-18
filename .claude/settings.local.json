@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp *)",
+      "Bash(Get-ChildItem -Recurse -File C:\\\\Users\\\\Admin\\\\Day28-Track01-AI-Pilot-Plan)",
+      "Bash(Select-Object FullName)"
+    ]
+  }
+}
